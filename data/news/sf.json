@@ -3,8 +3,18 @@
   "name": "UC San Francisco",
   "strategy": "playwright",
   "source": "https://innovation.ucsf.edu/media/news",
-  "crawledAt": "2026-11-22T13:12:02.159Z",
+  "crawledAt": "2026-11-29T21:15:08.253Z",
   "items": [
+    {
+      "id": "sf-innovation-ucsf-edu-ucsf-study-finds-brains-wernickes-area-plans-words-250-milliseconds-you-speak",
+      "campus": "sf",
+      "title": "UCSF Study Finds Brain’s Wernicke’s Area Plans Words 250 Milliseconds Before You Speak",
+      "summary": "UCSF Study Finds Brain’s Wernicke’s Area Plans Words 250 Milliseconds Before You Speak",
+      "publishedAt": "",
+      "sourceUrl": "https://innovation.ucsf.edu/media/news/ucsf-study-finds-brains-wernickes-area-plans-words-250-milliseconds-you-speak",
+      "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
+      "sourceHost": "innovation.ucsf.edu"
+    },
     {
       "id": "sf-innovation-ucsf-edu-start-first-how-university-ventures-programs-are-rewriting-tech-transfer-playbook",
       "campus": "sf",
@@ -142,16 +152,6 @@
       "summary": "UCSF spinout nets $9.1 M to test virus therapy for brain cancer in China",
       "publishedAt": "",
       "sourceUrl": "https://innovation.ucsf.edu/media/news/ucsf-spinout-nets-91-m-test-virus-therapy-brain-cancer-china",
-      "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
-      "sourceHost": "innovation.ucsf.edu"
-    },
-    {
-      "id": "sf-innovation-ucsf-edu-how-impossible-idea-led-pancreatic-cancer-breakthrough",
-      "campus": "sf",
-      "title": "How an ‘Impossible’ Idea Led to a Pancreatic Cancer Breakthrough",
-      "summary": "How an ‘Impossible’ Idea Led to a Pancreatic Cancer Breakthrough",
-      "publishedAt": "2026-05-12T07:00:00.000Z",
-      "sourceUrl": "https://innovation.ucsf.edu/media/news/how-impossible-idea-led-pancreatic-cancer-breakthrough",
       "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
       "sourceHost": "innovation.ucsf.edu"
     }
