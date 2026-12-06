@@ -3,7 +3,7 @@
   "name": "UC San Francisco",
   "strategy": "playwright",
   "source": "https://innovation.ucsf.edu/media/news",
-  "crawledAt": "2026-11-29T21:15:08.253Z",
+  "crawledAt": "2026-12-06T21:12:10.789Z",
   "items": [
     {
       "id": "sf-innovation-ucsf-edu-ucsf-study-finds-brains-wernickes-area-plans-words-250-milliseconds-you-speak",

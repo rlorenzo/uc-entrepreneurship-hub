@@ -3,14 +3,14 @@
   "name": "UC San Diego",
   "strategy": "playwright",
   "source": "https://today.ucsd.edu/research/business-and-economics",
-  "crawledAt": "2026-11-29T21:14:57.035Z",
+  "crawledAt": "2026-12-06T21:11:56.788Z",
   "items": [
     {
       "id": "sd-today-ucsd-edu-how-to-buy-a-little-more-happiness-this-holiday-season",
       "campus": "sd",
       "title": "How to Buy a Little More Happiness This Holiday Season",
       "summary": "With holiday budgets stretched, a UC San Diego professor of marketing and behavioral sciences explains why purchases that fit our personalities can bring greater happiness – and what that means for shopping for ourselves and others.",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
       "sourceUrl": "https://today.ucsd.edu/story/how-to-buy-a-little-more-happiness-this-holiday-season",
       "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/Happy-Young-Woman-Paying-photo-by-iStock_Jose-Calsina.jpg",
       "sourceHost": "today.ucsd.edu"

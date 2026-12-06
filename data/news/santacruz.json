@@ -3,16 +3,16 @@
   "name": "UC Santa Cruz",
   "strategy": "rss",
   "source": "https://news.ucsc.edu/feed/",
-  "crawledAt": "2026-10-20T05:25:38.565Z",
+  "crawledAt": "2026-12-06T21:11:18.456Z",
   "items": [
     {
-      "id": "santacruz-news-ucsc-edu-uc-santa-cruz-2026-sf-tech-week",
+      "id": "santacruz-news-ucsc-edu-alumna-makes-history-with-anthropics-stock-market-debut",
       "campus": "santacruz",
-      "title": "UC Santa Cruz hosts AI summit and hackathon events for SF Tech Week",
-      "summary": "The two events brought together industry leaders, founders, builders, and students.",
-      "publishedAt": "2026-10-16T21:51:23.000Z",
-      "sourceUrl": "https://news.ucsc.edu/2026/10/uc-santa-cruz-2026-sf-tech-week/",
-      "imageUrl": "https://news.ucsc.edu/wp-content/uploads/2026/10/DSC02575-scaled.jpg",
+      "title": "Alumna makes history with Anthropic’s stock market debut",
+      "summary": "In a world driven by technology and the promise of artificial intelligence, Anthropic co-founder Daniela Amodei (College 10, now John R. Lewis, ’09, literature) remains an ardent champion of what makes us human.",
+      "publishedAt": "2026-11-30T23:46:27.000Z",
+      "sourceUrl": "https://news.ucsc.edu/2026/11/alumna-makes-history-with-anthropics-stock-market-debut/",
+      "imageUrl": "https://news.ucsc.edu/wp-content/uploads/2026/11/GettyImages-2249992725-e1796082168531.jpg",
       "sourceHost": "news.ucsc.edu"
     }
   ],
