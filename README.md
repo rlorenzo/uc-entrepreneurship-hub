@@ -155,19 +155,23 @@ To enable: in the GitHub repo settings, **Settings → Pages → Source: GitHub 
 
 ### Per-PR previews: Cloudflare (Workers + Static Assets)
 
-Cloudflare auto-deploys every branch push (including PRs) to its own preview URL. The static-asset deploy is configured by the `wrangler.jsonc` at the repo root, and that file is the source of truth for how the Worker serves `dist/`. Connect the repo from the Cloudflare dashboard once and every PR gets a unique preview URL.
+Cloudflare builds every non-`main` branch push (including PRs) as a [Worker Preview](https://developers.cloudflare.com/workers/previews/) with its own URL. Production is GitHub Pages, so Cloudflare does not deploy `main`. The Worker is configured by `cloudflare.config.ts` and deployed with the [`cf` CLI](https://developers.cloudflare.com/cf/); `@cloudflare/vite-plugin` in `vite.config.ts` writes the build to `.cloudflare/output/` (skipped when `VITE_GH_PAGES=1`).
 
-**Build settings** (Cloudflare dashboard → your project → Settings → Build):
+**Build settings** (Cloudflare dashboard → your Worker → Settings → Build, or `cf builds workers edit`). An existing Worker still on `wrangler versions upload` first needs the one-time, irreversible **Switch to Worker Previews** step (`cf builds workers migrate-to-previews`).
 
-| Field          | Value                                                                      |
-| -------------- | -------------------------------------------------------------------------- |
-| Build command  | `pnpm run build`                                                           |
-| Deploy command | `npx wrangler versions upload` (default for Workers projects, leave as-is) |
-| Root directory | _(empty)_                                                                  |
+| Field                     | Value                                                                 |
+| ------------------------- | --------------------------------------------------------------------- |
+| Build command             | `pnpm run build`                                                      |
+| Preview command           | `npx cf previews deploy` (rebuilds in preview mode; not `--prebuilt`) |
+| Production watch path     | exclude `*` (skips `main` builds; GitHub Pages is production)         |
+| Production deploy command | `npx cf workers versions create --prebuilt` (uploads, never deploys)  |
+| Root directory            | _(empty)_                                                             |
 
-The Worker's name in `wrangler.jsonc` (`"name": "uc-entrepreneurship-hub"`) must match your Cloudflare project name. Update either the file or the dashboard until they agree.
+Watch paths are bypassed for pushes with no changed files, 3,000+ changed files, or 20+ commits, so a `main` build can still run occasionally. The production deploy command only uploads a version, so those builds never change the live Worker.
 
-**Environment variables** (Settings → Environment variables, set on both Production + Preview):
+`worker.name` in `cloudflare.config.ts` (`"uc-entrepreneurship-hub"`) must match the Cloudflare Worker name. To check a preview build locally: `CLOUDFLARE_PREVIEW_BUILD=true pnpm cf build`.
+
+**Environment variables** (Settings → Environment variables, set on Preview):
 
 | Name                   | Value   |
 | ---------------------- | ------- |
