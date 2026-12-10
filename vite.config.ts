@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from "vite-plus";
 import react from "@vitejs/plugin-react";
+import { cloudflare } from "@cloudflare/vite-plugin";
 
 declare const process: { env: Record<string, string | undefined> };
 
@@ -56,7 +57,14 @@ export default defineConfig({
       "src/data/news.generated.ts",
     ],
   },
-  plugins: [react(), csp()],
+  // cloudflare() emits the Worker build `cf build` / `cf deploy` need (output
+  // goes to .cloudflare/output). Skipped for the GitHub Pages build, which
+  // uploads plain dist/, and under Vitest.
+  plugins: [
+    react(),
+    csp(),
+    ...(process.env.VITE_GH_PAGES === "1" || process.env.VITEST ? [] : [cloudflare()]),
+  ],
   base: process.env.VITE_GH_PAGES === "1" ? "/uc-entrepreneurship-hub/" : "/",
   resolve: {
     alias: {

@@ -5,7 +5,9 @@
     "src/main.{ts,tsx,js,jsx}",
     // Loaded by the test runner via vite.config.ts `test.setupFiles`, not
     // imported by any module, so register it as an entry for reachability.
-    "src/test/setup.ts"
+    "src/test/setup.ts",
+    // Read by the `cf` CLI (cf build / cf deploy), not imported by any module.
+    "cloudflare.config.ts"
   ],
   "duplicates": {},
   "health": {
