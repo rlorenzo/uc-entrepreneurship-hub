@@ -3,8 +3,28 @@
   "name": "UC San Diego",
   "strategy": "playwright",
   "source": "https://today.ucsd.edu/research/business-and-economics",
-  "crawledAt": "2026-12-06T21:11:56.788Z",
+  "crawledAt": "2026-12-14T04:18:11.847Z",
   "items": [
+    {
+      "id": "sd-today-ucsd-edu-san-diegos-defense-economy-grows-11-despite-federal-shutdown",
+      "campus": "sd",
+      "title": "San Diego’s Defense Economy Grows 11% Despite Federal Shutdown",
+      "summary": "​​​​​​​New report from UC San Diego’s Rady School of Management and the San Diego Military Advisory Council puts the military’s regional economic impact at nearly $60 billion, with more than 300,000 jobs supported",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "sourceUrl": "https://today.ucsd.edu/story/san-diegos-defense-economy-grows-11-despite-federal-shutdown",
+      "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/USNS-Lucy-Stone_photo-by-GD-NASSCO-251029-N-N2201-001-1200crop.jpg",
+      "sourceHost": "today.ucsd.edu"
+    },
+    {
+      "id": "sd-today-ucsd-edu-want-to-give-this-holiday-season-heres-how-to-make-the-biggest-impact",
+      "campus": "sd",
+      "title": "Want to Give This Holiday Season? Here’s How to Make the Biggest Impact",
+      "summary": "As the holiday season prompts many people to give, new research from UC San Diego economist Paul Niehaus asks how charitable dollars can make the greatest difference. His findings suggest that direct cash transfers, guided by data, could help reduce extreme poverty worldwide.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "sourceUrl": "https://today.ucsd.edu/story/want-to-give-this-holiday-season-heres-how-to-make-the-biggest-impact",
+      "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/Anna_Phiri_%28L%29%2C_William_Eswin_%28C%29%2C_Eswin_Daniel_%28R%29%2C_Malawi_2022%281%29%281%29.jpg",
+      "sourceHost": "today.ucsd.edu"
+    },
     {
       "id": "sd-today-ucsd-edu-how-to-buy-a-little-more-happiness-this-holiday-season",
       "campus": "sd",
@@ -33,26 +53,6 @@
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "sourceUrl": "https://today.ucsd.edu/story/why-punishment-doesnt-always-prevent-crime",
       "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/Punishmentt-concept-illustration-by-iStock_NiseriN-1275093078.jpg",
-      "sourceHost": "today.ucsd.edu"
-    },
-    {
-      "id": "sd-today-ucsd-edu-21st-century-india-center-expands-reach-and-global-impact",
-      "campus": "sd",
-      "title": "21st Century India Center Expands Reach and Global Impact",
-      "summary": "At UC San Diego, the 21st Century India Center is bringing together research, education and engagement to better understand the world’s most populous nation and strengthen connections between it and the United States.",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "sourceUrl": "https://today.ucsd.edu/story/21st-century-india-center-expands-reach-and-global-impact",
-      "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/hero_iStock-1434929987.jpg",
-      "sourceHost": "today.ucsd.edu"
-    },
-    {
-      "id": "sd-today-ucsd-edu-what-climate-change-is-costing-california",
-      "campus": "sd",
-      "title": "What Climate Change Is Costing California",
-      "summary": "New statewide report led by UC San Diego School of Global Policy and Strategy researchers examines climate change’s economic impacts; a second report from Scripps Institution of Oceanography takes a closer look at San Diego’s future.",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "sourceUrl": "https://today.ucsd.edu/story/what-climate-change-is-costing-california",
-      "imageUrl": "https://today.ucsd.edu/teaser_uploads/_social/California-Heat-Wave-photo-by-iStock_egdigital-1200.jpg",
       "sourceHost": "today.ucsd.edu"
     }
   ],
