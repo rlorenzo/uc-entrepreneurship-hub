@@ -3,7 +3,7 @@
   "name": "UC Riverside",
   "strategy": "playwright",
   "source": "https://news.ucr.edu/topic/business",
-  "crawledAt": "2026-12-14T04:17:56.924Z",
+  "crawledAt": "2026-12-20T17:41:50.774Z",
   "items": [
     {
       "id": "riverside-news-ucr-edu-qa-el-nino-and-californias-water-works",

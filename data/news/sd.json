@@ -3,7 +3,7 @@
   "name": "UC San Diego",
   "strategy": "playwright",
   "source": "https://today.ucsd.edu/research/business-and-economics",
-  "crawledAt": "2026-12-14T04:18:11.847Z",
+  "crawledAt": "2026-12-20T17:42:11.676Z",
   "items": [
     {
       "id": "sd-today-ucsd-edu-san-diegos-defense-economy-grows-11-despite-federal-shutdown",

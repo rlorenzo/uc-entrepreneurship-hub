@@ -3,8 +3,18 @@
   "name": "UC San Francisco",
   "strategy": "playwright",
   "source": "https://innovation.ucsf.edu/media/news",
-  "crawledAt": "2026-12-14T04:18:22.401Z",
+  "crawledAt": "2026-12-20T17:42:23.334Z",
   "items": [
+    {
+      "id": "sf-innovation-ucsf-edu-delve-bio-joins-forces-quest-diagnostics-improve-diagnosis-meningitis-and-encephalitis",
+      "campus": "sf",
+      "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
+      "summary": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "sourceUrl": "https://innovation.ucsf.edu/media/news/delve-bio-joins-forces-quest-diagnostics-improve-diagnosis-meningitis-and-encephalitis",
+      "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
+      "sourceHost": "innovation.ucsf.edu"
+    },
     {
       "id": "sf-innovation-ucsf-edu-kaon-emerges-stealth-265-million-decipher-brains-neural-code",
       "campus": "sf",
@@ -142,16 +152,6 @@
       "summary": "The inventor of CRISPR is skeptical about AI’s impact on medical innovation",
       "publishedAt": "",
       "sourceUrl": "https://innovation.ucsf.edu/media/news/inventor-crispr-skeptical-about-ai",
-      "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
-      "sourceHost": "innovation.ucsf.edu"
-    },
-    {
-      "id": "sf-innovation-ucsf-edu-rare-disease-program-2026",
-      "campus": "sf",
-      "title": "Rare Disease Program 2026",
-      "summary": "Rare Disease Program 2026",
-      "publishedAt": "",
-      "sourceUrl": "https://innovation.ucsf.edu/media/news/rare-disease-program-2026",
       "imageUrl": "sites/innovation.ucsf.edu/themes/custom/innovation_v2/assets/images/social-default.jpg",
       "sourceHost": "innovation.ucsf.edu"
     }

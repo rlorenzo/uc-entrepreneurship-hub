@@ -3,8 +3,18 @@
   "name": "UC Davis",
   "strategy": "playwright",
   "source": "https://iedo.ucdavis.edu/news",
-  "crawledAt": "2026-12-14T04:18:04.735Z",
+  "crawledAt": "2026-12-20T17:42:03.851Z",
   "items": [
+    {
+      "id": "davis-iedo-ucdavis-edu-uc-davis-awards-5-researchers-science-translation-and-innovative-research-grants",
+      "campus": "davis",
+      "title": "UC Davis Awards 5 Researchers Science Translation and Innovative Research Grants",
+      "summary": "The University of California, Davis, has awarded $400,000 through the Science Translation and Innovative Research (STAIR) Grant Program to help five researchers advance promising innovations with strong commercial potential.",
+      "publishedAt": "2026-12-17T16:25:17.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/uc-davis-awards-5-researchers-science-translation-and-innovative-research-grants",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/uc-davis-biological-agricultural-engineering-associate-professor-tina-jeoh-bioactives.jpg?h=ddc58dd3&itok=8Hpzrn4Y",
+      "sourceHost": "iedo.ucdavis.edu"
+    },
     {
       "id": "davis-iedo-ucdavis-edu-uc-davis-healths-ifm-fund-increases-its-commitment-delix-therapeutics-home-depression-trial",
       "campus": "davis",
@@ -13,6 +23,36 @@
       "publishedAt": "2026-11-10T16:32:55.000Z",
       "sourceUrl": "https://iedo.ucdavis.edu/news/uc-davis-healths-ifm-fund-increases-its-commitment-delix-therapeutics-home-depression-trial",
       "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/david-olson-clear-board-2000.jpeg?h=c673cd1c&itok=JJAkgoYM",
+      "sourceHost": "iedo.ucdavis.edu"
+    },
+    {
+      "id": "davis-iedo-ucdavis-edu-breakthrough-research-investment-ready-ventures-aggie-venture-accelerators-inaugural-cohort",
+      "campus": "davis",
+      "title": "From Breakthrough Research to Investment-ready Ventures: Aggie Venture Accelerator’s Inaugural Cohort Reaches Key Milestone",
+      "summary": "Aggie Venture Accelerator (AVA) celebrated its inaugural cohort as the participating startups—Pharm to Food, ThriveSpan Labs and SinewUS—completed the four-month program, advancing UC Davis life-science spinouts toward investor-ready ventures.",
+      "publishedAt": "2026-10-27T15:42:51.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/breakthrough-research-investment-ready-ventures-aggie-venture-accelerators-inaugural-cohort",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/AVA%20Demo%20Day.jpeg?h=316ba07c&itok=CZ1GBCzB",
+      "sourceHost": "iedo.ucdavis.edu"
+    },
+    {
+      "id": "davis-iedo-ucdavis-edu-uc-davis-partners-launch-scale-program-help-south-korean-startups-enter-us-market",
+      "campus": "davis",
+      "title": "UC Davis, Partners Launch Scale-Up Program to Help South Korean Startups Enter U.S. Market",
+      "summary": "UC Davis, FLANN and partners launched the nine-month Scale-Up Program to help South Korean life-sciences startups enter the U.S. market via Aggie Square, offering clinical collaboration, U.S. market validation, commercialization support, investor access and strategic partnerships.",
+      "publishedAt": "2026-10-05T19:27:17.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/uc-davis-partners-launch-scale-program-help-south-korean-startups-enter-us-market",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/AS--107-rt-web%20%281%29.png?h=2e976bc2&itok=GHRav1uM",
+      "sourceHost": "iedo.ucdavis.edu"
+    },
+    {
+      "id": "davis-iedo-ucdavis-edu-lab-livestock-how-customer-discovery-helped-2c-bioscience-find-its-focus",
+      "campus": "davis",
+      "title": "From Lab to Livestock: How Customer Discovery Helped 2C Bioscience Find Its Focus",
+      "summary": "Through the NSF I-Corps customer discovery program, 2C Bioscience found its beachhead market and a path towards faster commercialization—demonstrating how industry engagement can help turn lab innovations into viable business opportunities.",
+      "publishedAt": "2026-09-24T15:14:51.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/lab-livestock-how-customer-discovery-helped-2c-bioscience-find-its-focus",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/2C%20Bioscience%20Hero%20Image.jpg?h=3e07f1d9&itok=BRuHm-_l",
       "sourceHost": "iedo.ucdavis.edu"
     },
     {
@@ -56,13 +96,23 @@
       "sourceHost": "iedo.ucdavis.edu"
     },
     {
-      "id": "davis-iedo-ucdavis-edu-aggie-square-partners-release-first-community-benefits-progress-report-highlighting-early",
+      "id": "davis-iedo-ucdavis-edu-food-health-angels-network-launches-accelerate-science-driven-food-and-health-innovation",
       "campus": "davis",
-      "title": "Aggie Square Partners Release First Community Benefits Progress Report Highlighting Early Impact",
-      "summary": "The first Aggie Square Community Benefits Partnership Agreement (CBPA) Annual Progress Report has been released by UC Davis, the City of Sacramento and Wexford Science & Technology, documenting significant progress towards meeting many of the goals outlined in the CBPA.",
-      "publishedAt": "2026-04-02T22:40:20.000Z",
-      "sourceUrl": "https://iedo.ucdavis.edu/news/aggie-square-partners-release-first-community-benefits-progress-report-highlighting-early",
-      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/MB20251001_AggieSq_IMG_6025.jpg?h=4997dc06&itok=8Y1gDdgI",
+      "title": "Food & Health Angels Network Launches to Accelerate Science-Driven Food and Health Innovation",
+      "summary": "Introducing the Food & Health Angels Network, a groundbreaking initiative launched to accelerate science-driven innovations in food and health, addressing the pressing issue of metabolic disease.",
+      "publishedAt": "2026-03-19T16:15:08.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/food-health-angels-network-launches-accelerate-science-driven-food-and-health-innovation",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/real-food-pyramid-arrangement.jpg?h=5313cdcb&itok=vL82Pgy9",
+      "sourceHost": "iedo.ucdavis.edu"
+    },
+    {
+      "id": "davis-iedo-ucdavis-edu-uc-davis-highlights-translational-breakthroughs-and-startups-8th-annual-biotech-innovation",
+      "campus": "davis",
+      "title": "UC Davis Highlights Translational Breakthroughs and Startups at the 8th Annual Biotech Innovation Gallery",
+      "summary": "UC Davis showcased groundbreaking translational research and innovative biotech startups at the 8th Annual Biotech Innovation Gallery in San Francisco. Hosted by the UC Davis Innovation and Economic Development Office, the event brought in over 330 attendees to connect with and explore potential partnerships with researchers and startup founders, aligning with the J.P. Morgan Healthcare Conference",
+      "publishedAt": "2026-02-10T16:51:50.000Z",
+      "sourceUrl": "https://iedo.ucdavis.edu/news/uc-davis-highlights-translational-breakthroughs-and-startups-8th-annual-biotech-innovation",
+      "imageUrl": "https://iedo.ucdavis.edu/sites/g/files/dgvnsk16861/files/styles/sf_landscape_16x9/public/media/images/David%20Segal_BIG.jpg?h=9c4c0580&itok=cZtQYKZp",
       "sourceHost": "iedo.ucdavis.edu"
     },
     {
@@ -79,43 +129,18 @@
   "errors": [
     {
       "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/breakthrough-research-investment-ready-ventures-aggie-venture-accelerators-inaugural-cohort",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/breakthrough-research-investment-ready-ventures-aggie-venture-accelerators-inaugural-cohort"
-    },
-    {
-      "stage": "article",
       "url": "https://iedo.ucdavis.edu/news/uc-davis-health-strengthens-taiwan-partnerships-advance-biomedical-innovation",
       "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/uc-davis-health-strengthens-taiwan-partnerships-advance-biomedical-innovation"
     },
     {
       "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/uc-davis-partners-launch-scale-program-help-south-korean-startups-enter-us-market",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/uc-davis-partners-launch-scale-program-help-south-korean-startups-enter-us-market"
-    },
-    {
-      "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/lab-livestock-how-customer-discovery-helped-2c-bioscience-find-its-focus",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/lab-livestock-how-customer-discovery-helped-2c-bioscience-find-its-focus"
+      "url": "https://iedo.ucdavis.edu/news/aggie-square-partners-release-first-community-benefits-progress-report-highlighting-early",
+      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/aggie-square-partners-release-first-community-benefits-progress-report-highlighting-early"
     },
     {
       "stage": "article",
       "url": "https://iedo.ucdavis.edu/news/uc-davis-health-ventures-appoints-troels-adrian-strengthen-industry-partnerships-and-advance",
       "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/uc-davis-health-ventures-appoints-troels-adrian-strengthen-industry-partnerships-and-advance"
-    },
-    {
-      "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/food-health-angels-network-launches-accelerate-science-driven-food-and-health-innovation",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/food-health-angels-network-launches-accelerate-science-driven-food-and-health-innovation"
-    },
-    {
-      "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/uc-davis-highlights-translational-breakthroughs-and-startups-8th-annual-biotech-innovation",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/uc-davis-highlights-translational-breakthroughs-and-startups-8th-annual-biotech-innovation"
-    },
-    {
-      "stage": "article",
-      "url": "https://iedo.ucdavis.edu/news/venture-catalyst-fuels-record-year-uc-davis-innovation-startups",
-      "message": "HTTP 403 (bot manager denial) on https://iedo.ucdavis.edu/news/venture-catalyst-fuels-record-year-uc-davis-innovation-startups"
     }
   ]
 }
