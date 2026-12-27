@@ -3,7 +3,7 @@
   "name": "UC San Francisco",
   "strategy": "playwright",
   "source": "https://innovation.ucsf.edu/media/news",
-  "crawledAt": "2026-12-20T17:42:23.334Z",
+  "crawledAt": "2026-12-27T18:26:39.406Z",
   "items": [
     {
       "id": "sf-innovation-ucsf-edu-delve-bio-joins-forces-quest-diagnostics-improve-diagnosis-meningitis-and-encephalitis",

@@ -3,7 +3,7 @@
   "name": "UC Riverside",
   "strategy": "playwright",
   "source": "https://news.ucr.edu/topic/business",
-  "crawledAt": "2026-12-20T17:41:50.774Z",
+  "crawledAt": "2026-12-27T18:26:06.690Z",
   "items": [
     {
       "id": "riverside-news-ucr-edu-qa-el-nino-and-californias-water-works",
@@ -193,16 +193,6 @@
       "publishedAt": "",
       "sourceUrl": "https://news.ucr.edu/articles/2025/07/31/groundwater-depletion-sinks-home-prices-californias-central-valley",
       "imageUrl": "https://news.ucr.edu/sites/default/files/2025-07/960-gettyimages-2208627482-copy.jpg",
-      "sourceHost": "news.ucr.edu"
-    },
-    {
-      "id": "riverside-news-ucr-edu-school-business-joins-council-global-business-schools",
-      "campus": "riverside",
-      "title": "School of Business joins council of global business schools",
-      "summary": "UC Riverside’s School of Business has been accepted into the Graduate Management Admission Council, or GMAC, a prestigious global association of leading graduate business schools.",
-      "publishedAt": "",
-      "sourceUrl": "https://news.ucr.edu/articles/2025/07/17/school-business-joins-council-global-business-schools",
-      "imageUrl": "https://news.ucr.edu/sites/default/files/2025-07/960-2024-10-18_business_ribbon_cutting_139-copy_0_0.jpg",
       "sourceHost": "news.ucr.edu"
     }
   ],
